@@ -1,0 +1,443 @@
+<html class="dark" lang="en"><head></head><body class="bg-surface text-on-surface font-body selection:bg-primary-container selection:text-white">```html
+
+
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Manrope:wght@300;400;500;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary-container": "#e62117",
+              "on-secondary-fixed-variant": "#003ab2",
+              "on-surface-variant": "#e7bdb6",
+              "tertiary-fixed": "#d3e4ff",
+              "inverse-on-surface": "#2f3035",
+              "on-primary-fixed": "#410000",
+              "on-error-container": "#ffdad6",
+              "tertiary": "#a2c9ff",
+              "tertiary-container": "#0078d2",
+              "surface-dim": "#111317",
+              "inverse-primary": "#c00003",
+              "surface-container": "#1e2024",
+              "outline-variant": "#5e3f3b",
+              "on-surface": "#e2e2e8",
+              "on-tertiary-fixed-variant": "#004882",
+              "surface-container-low": "#1a1c20",
+              "surface-tint": "#ffb4a8",
+              "primary-fixed-dim": "#ffb4a8",
+              "surface-variant": "#333539",
+              "tertiary-fixed-dim": "#a2c9ff",
+              "on-primary-fixed-variant": "#930002",
+              "on-secondary-container": "#e4e7ff",
+              "primary": "#ffb4a8",
+              "surface-container-highest": "#333539",
+              "background": "#111317",
+              "error-container": "#93000a",
+              "surface-container-lowest": "#0c0e12",
+              "on-secondary": "#00277f",
+              "on-primary-container": "#fffeff",
+              "surface-container-high": "#282a2e",
+              "on-background": "#e2e2e8",
+              "on-secondary-fixed": "#001550",
+              "inverse-surface": "#e2e2e8",
+              "surface-bright": "#37393e",
+              "outline": "#ae8882",
+              "secondary-container": "#0056ff",
+              "on-tertiary": "#00315c",
+              "error": "#ffb4ab",
+              "secondary": "#b6c4ff",
+              "on-tertiary-fixed": "#001c38",
+              "primary-fixed": "#ffdad5",
+              "secondary-fixed-dim": "#b6c4ff",
+              "surface": "#111317",
+              "on-error": "#690005",
+              "on-primary": "#690001",
+              "on-tertiary-container": "#ffffff",
+              "secondary-fixed": "#dce1ff"
+            },
+            fontFamily: {
+              "headline": ["Space Grotesk"],
+              "body": ["Manrope"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .velocity-gradient {
+        background: linear-gradient(135deg, #ffb4a8 0%, #e62117 100%);
+      }
+      .glass-nav {
+        background: rgba(55, 57, 62, 0.6);
+        backdrop-filter: blur(20px);
+      }
+      .kinetic-grid {
+        display: grid;
+        grid-template-columns: repeat(12, 1fr);
+      }
+      .scanline {
+        background: linear-gradient(to bottom, transparent 50%, rgba(255, 255, 255, 0.05) 50%);
+        background-size: 100% 4px;
+      }
+    </style>
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 glass-nav border-b border-white/10 flex justify-between items-center px-8 h-20">
+<div class="text-2xl font-black italic tracking-tighter text-[#e62117] font-headline">DUCATI</div>
+<div class="hidden md:flex space-x-10 items-center">
+<a class="font-headline tracking-tight uppercase font-bold text-[#e62117] border-b-2 border-[#e62117] pb-1" href="#">Sport</a>
+<a class="font-headline tracking-tight uppercase font-bold text-on-surface/70 hover:text-on-surface transition-colors" href="#">Touring</a>
+<a class="font-headline tracking-tight uppercase font-bold text-on-surface/70 hover:text-on-surface transition-colors" href="#">Cruiser</a>
+<a class="font-headline tracking-tight uppercase font-bold text-on-surface/70 hover:text-on-surface transition-colors" href="#">Compare</a>
+</div>
+<div class="flex items-center space-x-6">
+<button class="material-symbols-outlined text-on-surface hover:bg-white/5 p-2 transition-all duration-200 active:scale-90">account_circle</button>
+<button class="material-symbols-outlined text-on-surface hover:bg-white/5 p-2 transition-all duration-200 active:scale-90">menu</button>
+</div>
+</nav>
+<main class="pt-20">
+<!-- Hero & Kinetic Gallery -->
+<section class="relative min-h-[921px] overflow-hidden px-8 py-12 flex flex-col justify-center">
+<div class="absolute top-20 right-0 w-2/3 h-full z-0 opacity-40">
+<img alt="Ducati Panigale V4" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-1000" data-alt="Close up of a red Ducati Panigale V4 motorcycle bodywork with sharp aerodynamic lines and metallic racing red finish in studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDtwa1i-1U0Ima0FkioeT78Ns6ozyIQ_fOAdATBj0z4rdpv6L82D7KzYLCMUalhG6clUjD1-S0JNi6LX9bZFVCXHyjX4Yu_r8CIXDsMtRheODSHzmlTUB3-RjnKvTSEMGATRMnB1sCI6ite1bVCoQ88ANK-UwEJjKEt3_cFLpD0LS42SQrJ7QxLomi6I1Hu-nVWOv6XTCBvYlLUHIyuv94qzajtAGGu_rlQdDUL7yVkrRN0-erH-9Aa9JYWUHc74YGlRCYzJe84NxtG"/>
+</div>
+<div class="relative z-10 max-w-4xl">
+<span class="font-label text-xs tracking-[0.2em] uppercase text-primary mb-4 block">Engineered for the Track</span>
+<h1 class="font-headline text-7xl md:text-9xl font-bold uppercase tracking-tighter leading-none mb-6">
+                    PANIGALE <br/> <span class="text-transparent border-t-2 border-b-2 border-primary/30 velocity-gradient bg-clip-text">V4 R</span>
+</h1>
+<p class="font-body text-xl max-w-xl text-on-surface-variant mb-12">
+                    The closest production model to a competition monster. A symphony of magnesium, titanium, and carbon fiber.
+                </p>
+<div class="flex flex-wrap gap-4">
+<button class="velocity-gradient px-8 py-4 font-headline font-bold uppercase tracking-widest text-white hover:scale-105 active:scale-95 transition-transform">
+                        Configure Your Build
+                    </button>
+<button class="border border-white/20 px-8 py-4 font-headline font-bold uppercase tracking-widest hover:bg-white/5 transition-all">
+                        Technical Specs
+                    </button>
+</div>
+</div>
+</section>
+<!-- Engine High-Res Gallery (Kinetic Asymmetry) -->
+<section class="py-24 bg-surface-container-low">
+<div class="max-w-7xl mx-auto px-8">
+<div class="grid grid-cols-12 gap-8 items-end">
+<div class="col-span-12 lg:col-span-7">
+<div class="relative aspect-video overflow-hidden">
+<img alt="Engine Detail" class="w-full h-full object-cover" data-alt="Macrophotography of a high-performance motorcycle engine showing intricate mechanical parts, bolts, and metallic textures with shallow depth of field" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAIaXz0WXrdAWGeckV2c6E7Mm_QyxASRz4Qhi_wSXkrui8q3F8RudLRm8D-vhorJqYGNEn7Fl5M3Ee8BVoh0S_glmzNnwapxO4XuuFVmRvAuns0HSZSjByDcMhLlHIg5HW67upERT1l4NOHteQmTQ7QCqUUxeymBTuwZDQdKVpkqgf7hyHUBihuUf6mepHc56ZGqVoSwrgP5ZQtPenL44HUvS737XIkSk24k7ImsDn0oqplnJ77AODHCDP36WQZRc7nSSB9OTyfaSZQ"/>
+<div class="absolute bottom-6 left-6 bg-surface-container-highest/90 backdrop-blur p-4">
+<span class="font-label text-[10px] uppercase tracking-widest text-primary block mb-1">Heart of the Beast</span>
+<span class="font-headline text-lg font-bold italic">DESMOSEDICI STRADALE R</span>
+</div>
+</div>
+</div>
+<div class="col-span-12 lg:col-span-5 space-y-8">
+<div class="aspect-square overflow-hidden">
+<img alt="Exhaust Detail" class="w-full h-full object-cover" data-alt="Close up of a titanium motorcycle exhaust system with heat-tinted blue and purple colors on the metal welds" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCeENGEoiKf9aeEeTHg4qRW5HDZctRbilRF5q51Ban9HjKwJsRNkPMK44VLYHn_-K7P1e5bo7_yfh_VEMSOdVKD0i-kOlUqZECfjkFvCpBHHGHBQVORQeWfGARrhAMm4bvTbqhKF3oFcPxf2hh8L5Yt8I8H4DTnU0sWso1p_Kk1gcYv3b9pLu7Qua_7VlOPiTd9-Qo9C4NmgiR1QoKGnQCVTV4ou_ItnU-mZDgE73Urxsax2eFVgJCxkqTbg0r7yTgZl2uL1x1t3ixl"/>
+</div>
+<div class="p-8 bg-surface-container border-l-4 border-primary">
+<h3 class="font-headline text-2xl font-bold uppercase mb-4">Racing Heritage</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed">
+                                Developed in collaboration with Ducati Corse, the 998cc engine reaches a maximum power of 218 hp at 15,500 rpm in Euro 5 configuration.
+                            </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Technical Specifications Section -->
+<section class="py-32 bg-surface">
+<div class="max-w-7xl mx-auto px-8">
+<div class="flex flex-col md:flex-row justify-between items-baseline mb-16 gap-4">
+<h2 class="font-headline text-5xl font-extrabold tracking-tighter uppercase">Technical Specifications</h2>
+<div class="flex items-center gap-4">
+<span class="font-label text-xs uppercase text-on-surface/50 tracking-widest">Model Year 2024</span>
+<div class="h-[1px] w-24 bg-primary/30"></div>
+</div>
+</div>
+<!-- Bento Grid of Specs -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-px bg-white/5 border border-white/5">
+<!-- Engine Type -->
+<div class="bg-surface-container p-8 flex flex-col justify-between hover:bg-surface-bright transition-colors group">
+<span class="font-label text-[10px] text-primary uppercase tracking-[0.2em] mb-8">Engine Type</span>
+<div>
+<span class="block font-headline text-2xl font-bold mb-2">Desmosedici Stradale 90° V4</span>
+<p class="text-xs text-on-surface-variant font-body leading-relaxed">Rearward-rotating crankshaft, 4 Desmodromically actuated valves per cylinder, liquid cooled</p>
+</div>
+</div>
+<!-- Displacement -->
+<div class="bg-surface-container-low p-8 flex flex-col justify-between hover:bg-surface-bright transition-colors">
+<span class="font-label text-[10px] text-primary uppercase tracking-[0.2em] mb-8">Displacement</span>
+<div>
+<span class="block font-headline text-5xl font-bold italic tracking-tighter">998 <span class="text-xl not-italic">CC</span></span>
+</div>
+</div>
+<!-- Bore x Stroke -->
+<div class="bg-surface-container p-8 flex flex-col justify-between hover:bg-surface-bright transition-colors">
+<span class="font-label text-[10px] text-primary uppercase tracking-[0.2em] mb-8">Bore x Stroke</span>
+<div>
+<span class="block font-headline text-3xl font-bold">81 x 48.4 mm</span>
+</div>
+</div>
+<!-- Compression -->
+<div class="bg-surface-container-low p-8 flex flex-col justify-between hover:bg-surface-bright transition-colors">
+<span class="font-label text-[10px] text-primary uppercase tracking-[0.2em] mb-8">Compression Ratio</span>
+<div>
+<span class="block font-headline text-4xl font-bold">14.0:1</span>
+</div>
+</div>
+<!-- Power -->
+<div class="bg-surface-container-low p-8 flex flex-col justify-between hover:bg-surface-bright transition-colors border-t border-white/5">
+<span class="font-label text-[10px] text-secondary uppercase tracking-[0.2em] mb-8">Power</span>
+<div>
+<span class="block font-headline text-5xl font-bold italic text-secondary">218 <span class="text-xl not-italic">HP</span></span>
+<span class="text-[10px] font-label text-on-surface/50 uppercase">@ 15,500 rpm</span>
+</div>
+</div>
+<!-- Torque -->
+<div class="bg-surface-container p-8 flex flex-col justify-between hover:bg-surface-bright transition-colors border-t border-white/5">
+<span class="font-label text-[10px] text-secondary uppercase tracking-[0.2em] mb-8">Torque</span>
+<div>
+<span class="block font-headline text-5xl font-bold italic text-secondary">111.3 <span class="text-xl not-italic">NM</span></span>
+<span class="text-[10px] font-label text-on-surface/50 uppercase">@ 12,000 rpm</span>
+</div>
+</div>
+<!-- Fuel System -->
+<div class="bg-surface-container-low p-8 flex flex-col justify-between hover:bg-surface-bright transition-colors border-t border-white/5">
+<span class="font-label text-[10px] text-primary uppercase tracking-[0.2em] mb-8">Fuel System</span>
+<div>
+<p class="text-xs text-on-surface-variant font-body leading-relaxed">Electronic fuel injection system. Twin injectors per cylinder. Full ride-by-wire elliptical throttle bodies.</p>
+</div>
+</div>
+<!-- Gearbox -->
+<div class="bg-surface-container p-8 flex flex-col justify-between hover:bg-surface-bright transition-colors border-t border-white/5">
+<span class="font-label text-[10px] text-primary uppercase tracking-[0.2em] mb-8">Gearbox</span>
+<div>
+<span class="block font-headline text-2xl font-bold">6 Speed</span>
+<p class="text-[10px] font-label text-on-surface/50 uppercase">With Ducati Quick Shift (DQS)</p>
+</div>
+</div>
+</div>
+<!-- Call to Action -->
+<div class="mt-20 flex flex-col md:flex-row items-center justify-between p-12 bg-surface-container-highest border border-white/10">
+<div class="mb-8 md:mb-0">
+<h4 class="font-headline text-3xl font-bold uppercase mb-2">Unrivaled Performance</h4>
+<p class="text-on-surface-variant">See how the V4 R stacks up against the competition.</p>
+</div>
+<button class="velocity-gradient flex items-center gap-3 px-10 py-5 font-headline font-black uppercase tracking-widest text-white shadow-xl shadow-primary-container/20 group">
+                        Compare This Bike
+                        <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">compare_arrows</span>
+</button>
+</div>
+</div>
+</section>
+<!-- 3D Engine Model Viewer -->
+<section class="py-32 bg-surface-container-lowest border-y border-white/5 overflow-hidden">
+<div class="max-w-7xl mx-auto px-8">
+<div class="flex flex-col lg:flex-row gap-16 items-center">
+<div class="lg:w-1/3 order-2 lg:order-1">
+<div class="inline-block px-3 py-1 bg-primary-container/20 border border-primary-container/30 text-primary font-label text-[10px] uppercase tracking-widest mb-6">Interactive Module</div>
+<h2 class="font-headline text-5xl font-extrabold tracking-tighter uppercase mb-6">Digital <br/>Twin <span class="text-primary">V4</span></h2>
+<p class="font-body text-on-surface-variant mb-10 leading-relaxed">
+                            Explore the architectural brilliance of the Desmosedici Stradale. Every titanium valve and magnesium casing rendered in high-fidelity 3D.
+                        </p>
+<div class="space-y-4">
+<button class="w-full bg-[#E62117] flex items-center justify-between p-6 hover:scale-[1.02] active:scale-[0.98] transition-all group shadow-xl shadow-[#E62117]/20 border-0">
+<span class="font-headline font-black text-xl uppercase tracking-widest flex items-center gap-3 text-white">
+<span class="material-symbols-outlined">settings_input_component</span>
+                                CONFIGURE
+                            </span>
+<span class="material-symbols-outlined text-white/70 group-hover:translate-x-1 transition-transform">arrow_forward_ios</span>
+</button>
+<button class="w-full flex items-center justify-between p-5 bg-surface-container border border-white/5 hover:border-primary/50 transition-all group">
+<span class="font-headline font-bold uppercase tracking-widest flex items-center gap-3">
+<span class="material-symbols-outlined text-primary group-hover:rotate-180 transition-transform duration-700">sync</span>
+                                    Rotate
+                                </span>
+<span class="text-[10px] font-label uppercase text-on-surface/30">Active</span>
+</button>
+<button class="w-full flex items-center justify-between p-5 bg-surface border border-white/5 hover:border-primary/50 transition-all group">
+<span class="font-headline font-bold uppercase tracking-widest flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">view_in_ar</span>
+                                    Exploded View
+                                </span>
+</button>
+<button class="w-full flex items-center justify-between p-5 bg-surface border border-white/5 hover:border-primary/50 transition-all group">
+<span class="font-headline font-bold uppercase tracking-widest flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">thermostat</span>
+                                    Thermal Map
+                                </span>
+</button>
+</div>
+</div>
+<div class="lg:w-2/3 order-1 lg:order-2 relative aspect-square lg:aspect-video bg-black rounded-lg overflow-hidden border border-white/10 group">
+<!-- Technical grid background -->
+<div class="absolute inset-0 opacity-20 pointer-events-none scanline"></div>
+<div class="absolute inset-0 opacity-10" style="background-image: radial-gradient(circle at center, #ffffff 1px, transparent 1px); background-size: 40px 40px;"></div>
+<!-- High Quality Placeholder Image -->
+<img alt="3D Engine Model" class="w-full h-full object-contain p-12 relative z-10 transition-transform duration-700 group-hover:scale-105" data-alt="Photorealistic 3D render of a Ducati V4 engine on a clean black studio background with dramatic rim lighting highlights on metallic surfaces" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAIaXz0WXrdAWGeckV2c6E7Mm_QyxASRz4Qhi_wSXkrui8q3F8RudLRm8D-vhorJqYGNEn7Fl5M3Ee8BVoh0S_glmzNnwapxO4XuuFVmRvAuns0HSZSjByDcMhLlHIg5HW67upERT1l4NOHteQmTQ7QCqUUxeymBTuwZDQdKVpkqgf7hyHUBihuUf6mepHc56ZGqVoSwrgP5ZQtPenL44HUvS737XIkSk24k7ImsDn0oqplnJ77AODHCDP36WQZRc7nSSB9OTyfaSZQ"/>
+<!-- HUD Elements -->
+<div class="absolute top-6 left-6 z-20 font-label text-[10px] text-white/50 space-y-1">
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+                                RENDERING ENGINE: APEX_RT_v2
+                            </div>
+<div>FPS: 120.4</div>
+</div>
+<div class="absolute bottom-6 right-6 z-20 flex gap-4">
+<div class="p-3 bg-black/60 backdrop-blur border border-white/10 text-white/80">
+<span class="material-symbols-outlined block text-sm">fullscreen</span>
+</div>
+<div class="p-3 bg-black/60 backdrop-blur border border-white/10 text-white/80">
+<span class="material-symbols-outlined block text-sm">zoom_in</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Engine Performance Section -->
+<section class="py-32 bg-surface-container-lowest">
+<div class="max-w-7xl mx-auto px-8">
+<div class="mb-16">
+<h2 class="font-headline text-5xl font-extrabold tracking-tighter uppercase mb-6">Engine Performance</h2>
+<p class="font-body text-xl max-w-3xl text-on-surface-variant">
+                        The Desmosedici Stradale 90° V4 is a masterpiece of mechanical engineering. It delivers a linear yet explosive power curve, with over 80% of peak torque available from 6,000 rpm, culminating in a screaming 218 HP peak at the 16,500 rpm redline.
+                    </p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+<!-- Horsepower Chart -->
+<div class="bg-surface-container p-8 border border-white/5 relative group overflow-hidden">
+<div class="flex justify-between items-center mb-8">
+<h3 class="font-headline text-xl font-bold uppercase tracking-tight">Horsepower <span class="text-primary-container">vs</span> RPM</h3>
+<span class="text-[10px] font-label text-on-surface/50 uppercase tracking-widest">Peak: 218 HP</span>
+</div>
+<div class="relative h-64 w-full">
+<!-- SVG Chart Simulation -->
+<svg class="w-full h-full" preserveaspectratio="none" viewbox="0 0 400 200">
+<!-- Grid Lines -->
+<line stroke="white" stroke-opacity="0.05" stroke-width="1" x1="0" x2="400" y1="0" y2="0"></line>
+<line stroke="white" stroke-opacity="0.05" stroke-width="1" x1="0" x2="400" y1="50" y2="50"></line>
+<line stroke="white" stroke-opacity="0.05" stroke-width="1" x1="0" x2="400" y1="100" y2="100"></line>
+<line stroke="white" stroke-opacity="0.05" stroke-width="1" x1="0" x2="400" y1="150" y2="150"></line>
+<!-- Data Line (HP) -->
+<path class="drop-shadow-[0_0_8px_rgba(230,33,23,0.4)]" d="M0,190 Q50,185 100,160 T200,100 T300,40 T400,10" fill="none" stroke="#e62117" stroke-linecap="round" stroke-width="3"></path>
+<!-- Axis Labels (Simplified) -->
+<text fill="white" fill-opacity="0.4" font-family="Inter" font-size="8" x="0" y="198">2k</text>
+<text fill="white" fill-opacity="0.4" font-family="Inter" font-size="8" x="385" y="198">16.5k</text>
+</svg>
+</div>
+<div class="mt-4 flex justify-between font-label text-[10px] uppercase tracking-widest text-on-surface/30">
+<span>Revolution Range</span>
+<span>Dyno Certified</span>
+</div>
+</div>
+<!-- Torque Chart -->
+<div class="bg-surface-container p-8 border border-white/5 relative group overflow-hidden">
+<div class="flex justify-between items-center mb-8">
+<h3 class="font-headline text-xl font-bold uppercase tracking-tight">Torque <span class="text-primary-container">vs</span> RPM</h3>
+<span class="text-[10px] font-label text-on-surface/50 uppercase tracking-widest">Peak: 111.3 Nm</span>
+</div>
+<div class="relative h-64 w-full">
+<!-- SVG Chart Simulation -->
+<svg class="w-full h-full" preserveaspectratio="none" viewbox="0 0 400 200">
+<!-- Grid Lines -->
+<line stroke="white" stroke-opacity="0.05" stroke-width="1" x1="0" x2="400" y1="0" y2="0"></line>
+<line stroke="white" stroke-opacity="0.05" stroke-width="1" x1="0" x2="400" y1="50" y2="50"></line>
+<line stroke="white" stroke-opacity="0.05" stroke-width="1" x1="0" x2="400" y1="100" y2="100"></line>
+<line stroke="white" stroke-opacity="0.05" stroke-width="1" x1="0" x2="400" y1="150" y2="150"></line>
+<!-- Data Line (Torque) -->
+<path class="drop-shadow-[0_0_8px_rgba(255,255,255,0.2)]" d="M0,160 Q100,100 200,80 T300,75 T400,90" fill="none" stroke="white" stroke-linecap="round" stroke-width="3"></path>
+<!-- Axis Labels (Simplified) -->
+<text fill="white" fill-opacity="0.4" font-family="Inter" font-size="8" x="0" y="198">2k</text>
+<text fill="white" fill-opacity="0.4" font-family="Inter" font-size="8" x="385" y="198">16.5k</text>
+</svg>
+</div>
+<div class="mt-4 flex justify-between font-label text-[10px] uppercase tracking-widest text-on-surface/30">
+<span>Newton-Meters</span>
+<span>Optimized Delivery</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Dynamic Spec Component -->
+<section class="py-24 bg-surface-container-lowest">
+<div class="max-w-7xl mx-auto px-8 grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+<div class="order-2 md:order-1">
+<h2 class="font-headline text-4xl font-bold uppercase mb-8">Telemetry Interface</h2>
+<div class="space-y-6">
+<div class="bg-surface p-6">
+<div class="flex justify-between items-center mb-2">
+<span class="font-label text-xs uppercase tracking-widest">Power Delivery</span>
+<span class="text-primary font-headline font-bold">98%</span>
+</div>
+<div class="h-1 w-full bg-white/5">
+<div class="h-full velocity-gradient w-[98%]"></div>
+</div>
+</div>
+<div class="bg-surface p-6">
+<div class="flex justify-between items-center mb-2">
+<span class="font-label text-xs uppercase tracking-widest">Aero Efficiency</span>
+<span class="text-secondary font-headline font-bold">92%</span>
+</div>
+<div class="h-1 w-full bg-white/5">
+<div class="h-full bg-secondary-container w-[92%]"></div>
+</div>
+</div>
+<div class="bg-surface p-6">
+<div class="flex justify-between items-center mb-2">
+<span class="font-label text-xs uppercase tracking-widest">Lean Angle Tech</span>
+<span class="text-on-surface font-headline font-bold">MAX</span>
+</div>
+<div class="h-1 w-full bg-white/5">
+<div class="h-full bg-on-surface w-full"></div>
+</div>
+</div>
+</div>
+</div>
+<div class="order-1 md:order-2">
+<img alt="Dashboard" class="w-full grayscale brightness-75 border-l border-t border-white/10" data-alt="Digital motorcycle instrument cluster showing RPM, speed, and racing telematics with a futuristic UI design in glowing red and white" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD1pdw9Cg5eymI72G0zWE0r1uv0Y79mSugug6wU0RQDI4YpIa-6apzeGJp27b97wDMbpk_mk6ENEIoNcmvqFMqDl2Htt4AMfvzF5td2B8a58EPBoLESh7IAffGYiblzQnG-NbuY7nnvPyAjlFzJwlZwHG_I41ZGqrg1fjEcYmBhvblcySFh2pbBH8bJs407-s_ljHY7WGY2Cmkq6iopowMA7xMsCauv1WmHIuwaVkqrB0c_AHYhtHFI9jnWJdIZ5p2qqtr1ViXPBSt8"/>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#111317] w-full pt-24 pb-12 border-t border-white/5">
+<div class="max-w-7xl mx-auto px-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
+<div>
+<div class="text-lg font-bold text-white mb-6 font-headline">DUCATI</div>
+<p class="font-body text-gray-500 text-sm leading-relaxed">
+                    Precision-engineered machines for those who demand the pinnacle of performance and Italian design.
+                </p>
+</div>
+<div class="flex flex-col space-y-4">
+<span class="font-label text-xs tracking-widest uppercase text-[#e62117] mb-2">Brand</span>
+<a class="font-label text-xs tracking-widest uppercase text-gray-500 hover:text-[#e62117] transition-colors" href="#">Heritage</a>
+<a class="font-label text-xs tracking-widest uppercase text-gray-500 hover:text-[#e62117] transition-colors" href="#">Racing</a>
+</div>
+<div class="flex flex-col space-y-4">
+<span class="font-label text-xs tracking-widest uppercase text-[#e62117] mb-2">Support</span>
+<a class="font-label text-xs tracking-widest uppercase text-gray-500 hover:text-[#e62117] transition-colors" href="#">Service</a>
+<a class="font-label text-xs tracking-widest uppercase text-gray-500 hover:text-[#e62117] transition-colors" href="#">Newsletter</a>
+</div>
+<div class="flex flex-col space-y-4">
+<span class="font-label text-xs tracking-widest uppercase text-[#e62117] mb-2">Legal</span>
+<a class="font-label text-xs tracking-widest uppercase text-gray-500 hover:text-[#e62117] transition-colors" href="#">Privacy</a>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-8 mt-24 pt-8 border-t border-white/5">
+<p class="font-label text-xs tracking-widest uppercase text-gray-500">© 2024 PRECISION MOTORWORKS. ALL RIGHTS RESERVED.</p>
+</div>
+</footer>
+```</body></html>
